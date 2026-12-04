@@ -1,0 +1,64 @@
+{
+    "error_string": "Success.",
+    "export_time": 47,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 169,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 241.96412658691406,
+                "Bridge": 749.9799194335938,
+                "Custom": 6.197568893432617,
+                "Inner wall": 1185.297607421875,
+                "Internal solid infill": 1796.3023681640625,
+                "Outer wall": 1235.7294921875,
+                "Overhang wall": 515.5235595703125,
+                "Skirt": 8.058777809143066,
+                "Sparse infill": 753.2091064453125,
+                "Top surface": 820.5306396484375,
+                "Travel": 544.9345092773438,
+                "Undefined": 540.5887451171875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "unknown",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 259,
+            "id": 1,
+            "infill_time": 1150,
+            "layer_filament_change": 0,
+            "main_predication": 7852.166015625,
+            "make_perimeters_time": 1971,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 71.26752471923828,
+                        "height": 13.5,
+                        "width": 91.99678039550781,
+                        "x": 54.00160217285156,
+                        "y": 64.3662109375,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "print_base.stl",
+                    "triangle_count": 25242
+                }
+            ],
+            "sliced_time": 6092,
+            "sliced_time_with_cache": 2486,
+            "total_predication": 7854.017578125,
+            "triangle_count": 25242,
+            "warning_message": "It seems object print_base.stl has floating cantilever. Please re-orient the object or enable support generation."
+        }
+    ],
+    "sparse_infill_density": 20.0,
+    "wall_loops": 2
+}

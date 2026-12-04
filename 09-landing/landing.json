@@ -1,0 +1,95 @@
+{
+  "theme": "mono-dark",
+  "en": {
+    "name": "Pebble Weather Clock",
+    "tagline": "A calm desk clock that glows blue before it rains.",
+    "intro": "Pebble is a palm-sized clock shaped like a smooth stone. It shows the time and today's weather on a small color screen. When rain is likely in the next hour, its base breathes a soft blue light, so you know to grab an umbrella.",
+    "target_price": "About $60",
+    "status": "This is a design-stage prototype. It has been designed and checked on a computer, but no unit has been built or tested yet, and it is not for sale. We made this page to see if people want one.",
+    "features": [
+      {
+        "title": "Know about rain at a glance",
+        "body": "When rain is likely within the hour, the base slowly breathes soft blue. When the chance passes, the light goes off. You can notice it from across the room.",
+        "image": "dark"
+      },
+      {
+        "title": "Time and today's weather, nothing else",
+        "body": "One small screen shows the time, a weather icon, the temperature, and today's high and low. No apps to open, no feeds to scroll.",
+        "image": "hero"
+      },
+      {
+        "title": "Looks like a stone, not a gadget",
+        "body": "Rounded edges, no screws on top, and a small footprint of about 3.6 by 2.8 inches. It's meant to sit quietly on a desk or nightstand.",
+        "image": "hero"
+      },
+      {
+        "title": "Plug in, join Wi-Fi, done",
+        "body": "It runs on any USB-C phone charger. No battery to charge. You set up Wi-Fi once from a web page on your phone, then it updates itself.",
+        "image": "exploded"
+      }
+    ],
+    "specs": [
+      ["Size", "About 3.6 x 2.8 x 1.4 in (92 x 71 x 35 mm), design value"],
+      ["Weight", "Not known yet. Goal is under 7 oz (200 g)"],
+      ["Screen", "1.54 in color screen, 240 x 240 pixels"],
+      ["Rain light", "Ring of 12 LEDs under a frosted base, slow blue breathing"],
+      ["Connection", "2.4 GHz home Wi-Fi"],
+      ["Power", "USB-C, 5 V. Designed to use under 2.5 W, so a basic phone charger works"],
+      ["Battery", "None. It stays plugged in"],
+      ["Weather data", "Today's weather and the next hour's rain chance only. No multi-day forecast"]
+    ],
+    "faq": [
+      ["Can I buy one now?", "No. It's a design-stage prototype and not for sale. If you tap \"I want one\" and leave your email, we'll only use it to tell you if it moves forward."],
+      ["Does it need an app?", "No. The first time you plug it in, it opens a simple setup page on your phone where you pick your Wi-Fi. After that it runs on its own."],
+      ["Where does the weather come from?", "The plan is a free online weather service called Open-Meteo. We still need to confirm it gives next-hour rain for every town, so this may change."],
+      ["Does it have an alarm or sound?", "No. It has no speaker, no alarm and no touch screen. It's meant to be quiet."],
+      ["Can I use it outside?", "No. It is not waterproof and is made for indoor desks and shelves."]
+    ]
+  },
+  "zh": {
+    "name": "卵石天气钟",
+    "tagline": "一只安静的桌面钟，下雨前会亮起蓝光。",
+    "intro": "卵石天气钟只有手掌大，外形像一块光滑的石头。小彩屏上显示时间和今天的天气。一小时内可能下雨时，底座会慢慢呼吸般地亮起柔和的蓝光，提醒你带伞。",
+    "target_price": "432 元以内",
+    "status": "这是设计阶段的样机。目前只在电脑上完成了设计和检查，还没有做出实物，也没有实测过，现在不卖。做这一页是想问问大家想不想要。",
+    "features": [
+      {
+        "title": "一眼就知道要不要带伞",
+        "body": "一小时内可能下雨时，底座会慢慢呼吸般亮起蓝光；雨的可能性过去，灯就灭了。隔着房间也能看到。",
+        "image": "dark"
+      },
+      {
+        "title": "只显示时间和今天的天气",
+        "body": "一块小屏幕，显示时间、天气图标、气温和今天的最高最低温。不用打开手机，也不用刷信息。",
+        "image": "hero"
+      },
+      {
+        "title": "像一块石头，不像电子产品",
+        "body": "边角圆润，顶上看不到螺丝，占地大约 92 × 71 毫米。放在书桌或床头都不显眼。",
+        "image": "hero"
+      },
+      {
+        "title": "插上电，连上 Wi-Fi 就行",
+        "body": "用任何 USB-C 手机充电器供电，没有电池要充。第一次用手机网页连一次 Wi-Fi，之后自己更新。",
+        "image": "exploded"
+      }
+    ],
+    "specs": [
+      ["尺寸", "约 92 × 71 × 35 毫米（设计值）"],
+      ["重量", "还不知道，目标是 200 克以内"],
+      ["屏幕", "1.54 英寸彩屏，240 × 240 像素"],
+      ["下雨灯", "磨砂底座下的 12 颗 LED 灯环，蓝光慢慢呼吸"],
+      ["联网", "2.4 GHz 家用 Wi-Fi"],
+      ["供电", "USB-C，5 V。设计功耗低于 2.5 W，普通手机充电器就够"],
+      ["电池", "没有，需要一直插着电"],
+      ["天气内容", "只有今天的天气和下一小时的降雨概率，没有多日预报"]
+    ],
+    "faq": [
+      ["现在能买吗？", "不能。这是设计阶段的样机，还没开卖。如果你点了“想要”并留下邮箱，我们只会在项目往前推进时通知你。"],
+      ["需要装 App 吗？", "不需要。第一次插电时，它会在你手机上打开一个简单的设置网页，选好 Wi-Fi 就行，之后自己运行。"],
+      ["天气数据从哪来？", "计划用免费的在线天气服务 Open-Meteo。它是否能给每个城市下一小时的降雨概率，我们还要确认，所以可能会换。"],
+      ["有闹钟或声音吗？", "没有。没有喇叭、没有闹钟、也不是触摸屏，就是安静地放着。"],
+      ["能放在户外吗？", "不能。它不防水，只适合放在室内的桌子或架子上。"]
+    ]
+  }
+}
